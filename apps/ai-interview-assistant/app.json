@@ -1,0 +1,14 @@
+{
+  "id": "e4f8a123-5678-4901-abcd-ef1234567890",
+  "name": "AI Smart Mock Interview Assistant",
+  "nameSlug": "ai-smart-mock-interview-assistant",
+  "version": "1.0.0",
+  "description": "Enterprise AI Mock Technical Interview Bot for Rocket.Chat channels powered by LLM Function Calling & STAR evaluation.",
+  "author": {
+    "name": "Prashant Powar",
+    "homepage": "https://github.com/Prashantpowar45/Rocket.Chat"
+  },
+  "classFile": "AiInterviewAssistantApp.ts",
+  "iconFile": "icon.png",
+  "requiredApiVersion": "^1.19.0"
+}
